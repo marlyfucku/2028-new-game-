@@ -1,0 +1,59 @@
+body {
+    background: #12649b;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 20px;
+}
+
+#board {
+    width: 430px;
+    margin: 20px auto;
+    padding: 10px;
+    background: #514f4d;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-gap: 10px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: #cdc1b4;
+    border-radius: 3px;
+}
+
+.tile {
+    width: 100px;
+    height: 100px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 32px;
+    color: #776e65;
+    transition: transform 0.15s, opacity 0.2s;
+}
+
+.tile.new {
+    animation: appear 0.2s ease;
+}
+@keyframes appear {
+    from { transform: scale(0.3); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+}
+
+.tile-2  { background: #e8f1ff; color: #445; }
+.tile-4  { background: #d6e4ff; color: #445; }
+.tile-8  { background: #b3d1ff; color: #223; }
+.tile-16 { background: #8ab8ff; color: white; }
+.tile-32 { background: #5e9eff; color: white; }
+.tile-64 { background: #2e82ff; color: white; }
+
+.tile-128 { background: #ffa8c5; color: white; font-size: 28px; }
+.tile-256 { background: #ff85b0; color: white; font-size: 28px; }
+.tile-512 { background: #ff5f9a; color: white; font-size: 28px; }
+
+.tile-1024 { background: #ffcf6f; color: white; font-size: 24px; }
+.tile-2048 { background: #ffb84d; color: white; font-size: 24px; }
